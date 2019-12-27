@@ -21,4 +21,4 @@ service:
 
 To link the service with other job you will have to pass the following parameter in job creation `--link service_$$JOB_NAME:nginx`
 
-`$$JOB_NAME` is the name of target job. The main . function create it, and you have to concat with prefix service_ to get the correct service.
+`$$JOB_NAME` is the name of target job. The main . function create it, and you have to concat with prefix `service_` to get the correct service.
